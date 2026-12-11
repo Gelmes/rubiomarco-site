@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="12-week 1:1 coaching for men who keep the peace at their own expense. Reveal, Reclaim, Reinforce.">
+<meta property="og:title" content="Freedom Mentor: Reveal • Reclaim • Reinforce">
+<meta property="og:description" content="Coaching for men who are done keeping the peace at their own expense.">
+<meta property="og:image" content="https://rubiomarco.com/logo-320.png">
+<title>Freedom Mentor — Reveal • Reclaim • Reinforce</title>
+<!-- No tracking pixels on purpose. -->
+<link rel="icon" type="image/png" href="logo-96.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette: change the accent here and it carries through the page */
+  --bg:#f3efe6; --bg2:#fbf9f3; --bg3:#ffffff;
+  --ink:#15130d; --ink-soft:#4b463a; --muted:#6f6a5a;
+  --line:rgba(21,19,13,.12); --line-strong:rgba(21,19,13,.24);
+  --accent:#1F7A5C; --accent-hover:#17634a; --accent2:#C9822B;
+  --accent-glow:rgba(31,122,92,.45);
+  --shadow:0 1px 2px rgba(21,19,13,.06),0 18px 40px -24px rgba(21,19,13,.4);
+  --shadow-card:0 2px 6px rgba(21,19,13,.08),0 30px 60px -28px rgba(21,19,13,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.display{font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:.97}
+.ital{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.grad{background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;line-height:1.25;padding:.12em .1em;margin:-.26em -.1em}
+.kicker{font-family:"Geist Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:.4rem;font-family:"Geist Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;padding:.42rem .7rem;border-radius:99px;border:1px solid var(--line);color:var(--ink-soft);background:color-mix(in srgb,var(--bg2) 70%,transparent);backdrop-filter:blur(8px)}
+.surface{background:var(--bg2);border:1px solid var(--line);border-radius:1.1rem;box-shadow:var(--shadow)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;white-space:nowrap;font-weight:600;font-size:.92rem;padding:.72rem 1.3rem;border-radius:99px;color:#fff;border:1px solid transparent;background:var(--accent);box-shadow:0 12px 30px -10px var(--accent-glow);transition:transform .18s,box-shadow .25s,background .18s;cursor:pointer;font-family:inherit}
+.cta:hover{transform:translateY(-1px);background:var(--accent-hover)}
+.cta-dark{background:var(--ink);box-shadow:none;padding:.55rem 1.05rem;font-size:.85rem}
+.cta-dark:hover{background:#241f14}
+.cta-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong);box-shadow:none}
+.cta-ghost:hover{background:var(--bg3)}
+.w-full{width:100%}
+.arrow::after{content:"→";transition:transform .18s}
+.cta:hover .arrow::after,.cta.arrow:hover::after{transform:translateX(2px)}
+
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+.logo-mark{height:28px;width:auto;display:block}
+.hero-emblem{width:150px;height:auto;margin:0 auto 1.4rem;display:block;opacity:.92}
+.nav-links{display:flex;gap:1.6rem;font-size:.9rem;color:var(--ink-soft)}
+.nav-links a:hover{color:var(--ink)}
+@media(max-width:760px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;padding:96px 0 72px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(21,19,13,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(21,19,13,.025) 1px,transparent 1px);background-size:54px 54px;-webkit-mask-image:radial-gradient(125% 90% at 50% 32%,#000 42%,transparent 100%);mask-image:radial-gradient(125% 90% at 50% 32%,#000 42%,transparent 100%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:50%;top:-10%;width:900px;height:600px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(31,122,92,.11),rgba(201,130,43,.06),transparent);pointer-events:none}
+.hero > .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);margin:1.4rem auto 1.4rem;max-width:15ch}
+.hero h1 .ital{font-size:1.08em}
+.hero p.sub{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink-soft);max-width:36rem;margin:0 auto 2rem}
+.hero-ctas{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.hero-note{margin-top:1.2rem;font-size:.82rem;color:var(--muted)}
+.pillars{margin-top:3.5rem;display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}
+
+/* sections */
+section{padding:88px 0}
+.sec-head{text-align:center;max-width:42rem;margin:0 auto 3rem}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3.3rem);margin:.9rem 0 1rem}
+.sec-head p{color:var(--ink-soft);font-size:1.05rem}
+
+/* method tabs */
+.seg{display:inline-flex;border-radius:99px;background:rgba(21,19,13,.06);padding:4px;box-shadow:inset 0 1px 2px rgba(21,19,13,.1)}
+.seg button{position:relative;border:0;background:transparent;border-radius:99px;font:500 .875rem Inter,sans-serif;padding:.5rem 1.15rem;color:var(--muted);cursor:pointer;transition:color .2s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{color:var(--ink);background:#fff;box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(21,19,13,.1),0 6px 14px -6px rgba(21,19,13,.4)}
+.center{text-align:center}
+.method-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;margin-top:2rem;align-items:stretch}
+@media(max-width:820px){.method-grid{grid-template-columns:1fr}}
+.method-main{padding:2.2rem}
+.method-main .num{font-family:"Geist Mono",monospace;font-size:.75rem;color:var(--accent);letter-spacing:.14em}
+.method-main h3{font-size:2.4rem;margin:.6rem 0 1rem}
+.method-main p{color:var(--ink-soft);margin-bottom:1rem}
+.method-side{padding:1.6rem;display:flex;flex-direction:column;gap:.75rem}
+.method-side .row{display:flex;gap:.8rem;align-items:flex-start;padding:.9rem 1rem;border-radius:.8rem;background:var(--bg3);border:1px solid var(--line)}
+.dot{flex:none;width:8px;height:8px;border-radius:99px;background:var(--accent);margin-top:.5rem}
+
+/* weekly plan mock */
+.split{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:32px}}
+.split h2{font-size:clamp(2rem,4.2vw,3.1rem);margin:.9rem 0 1rem}
+.split p{color:var(--ink-soft);margin-bottom:1rem}
+.checks{list-style:none;display:flex;flex-direction:column;gap:.55rem;margin:1.2rem 0 1.6rem}
+.checks li{display:flex;gap:.55rem;font-size:.95rem;color:var(--ink-soft)}
+.checks li::before,.tier li::before{content:"";flex:none;width:16px;height:16px;margin-top:.2rem;border-radius:99px;background:color-mix(in srgb,var(--accent) 14%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%231F7A5C' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan{padding:1.2rem;box-shadow:var(--shadow-card)}
+.plan-head{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem 1rem;border-bottom:1px solid var(--line);margin-bottom:.6rem}
+.plan-row{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;padding:.8rem .5rem;border-bottom:1px dashed var(--line)}
+.plan-row:last-child{border-bottom:0}
+.wk{font-family:"Geist Mono",monospace;font-size:.7rem;color:var(--muted);width:3.2rem}
+.plan-row b{font-weight:600;font-size:.92rem;display:block}
+.plan-row span.d{font-size:.8rem;color:var(--muted)}
+.status{font-family:"Geist Mono",monospace;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .55rem;border-radius:99px;white-space:nowrap}
+.s-done{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.s-now{background:color-mix(in srgb,var(--accent2) 18%,transparent);color:#8a5614}
+.s-next{background:rgba(21,19,13,.06);color:var(--muted)}
+
+/* pricing */
+#pricing{background:linear-gradient(var(--bg),var(--bg2) 30%,var(--bg))}
+.price-top{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-bottom:2.6rem}
+.free-row{max-width:64rem;margin:0 auto 22px;padding:1.1rem 1.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.free-row .l{display:flex;gap:1rem;align-items:center}
+.free-row .tag{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.6rem}
+.free-row p{font-size:.92rem;color:var(--ink-soft)}
+.tiers{max-width:64rem;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.tiers{grid-template-columns:1fr}}
+.tier{position:relative;display:flex;flex-direction:column;padding:1.6rem}
+.tier.featured{margin:-12px 0;padding:2.3rem 1.6rem;border-color:color-mix(in srgb,var(--accent) 45%,transparent);box-shadow:var(--shadow-card),0 0 0 3px color-mix(in srgb,var(--accent) 10%,transparent)}
+@media(max-width:860px){.tier.featured{margin:0}}
+.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-family:"Geist Mono",monospace;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:linear-gradient(120deg,var(--accent),var(--accent2));padding:.36rem .75rem;border-radius:99px;white-space:nowrap;box-shadow:0 8px 20px -8px var(--accent-glow)}
+.tier h3{font-size:1.25rem}
+.tier .desc{margin-top:.25rem;font-size:.875rem;color:var(--muted)}
+.tier .price{margin-top:.9rem;display:flex;align-items:baseline;gap:.3rem;flex-wrap:wrap}
+.tier .price .amt{font-size:3rem}
+.tier .price .per{font-size:.875rem;color:var(--muted)}
+.tier .meta{margin-top:1rem;border:1px solid var(--line-strong);background:var(--bg3);border-radius:.75rem;padding:.6rem .85rem;font-size:.85rem;color:var(--ink)}
+.tier form,.tier .cta{margin-top:1rem}
+.tier ul{list-style:none;margin-top:1.25rem;display:flex;flex-direction:column;gap:.45rem}
+.tier li{display:flex;gap:.5rem;font-size:.875rem;color:var(--ink-soft)}
+.tier li small{display:block;font-size:.75rem;color:var(--muted)}
+.extras{max-width:64rem;margin:22px auto 0;display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+@media(max-width:860px){.extras{grid-template-columns:1fr}}
+.vip{background:var(--ink);color:var(--bg2);border-color:var(--ink);padding:1.8rem}
+.vip .desc,.vip li{color:rgba(251,249,243,.72)}
+.vip li::before{background-color:rgba(251,249,243,.12)}
+.vip .amt{color:#fff}
+.vip .cta{background:#fff;color:var(--ink);box-shadow:none}
+.vip .cta:hover{background:var(--bg)}
+.cont{padding:1.8rem}
+.fine{max-width:64rem;margin:1.6rem auto 0;text-align:center;font-size:.8rem;color:var(--muted)}
+
+/* marquee */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:1.1rem 0;background:var(--bg2)}
+.marquee-track{display:flex;gap:2.2rem;width:max-content;animation:mq 36s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:1.35rem;color:var(--ink-soft);white-space:nowrap}
+.marquee-track i{font-style:normal;color:var(--accent2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* faq */
+.faq{max-width:46rem;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq details{padding:1.1rem 1.3rem}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Geist Mono",monospace;color:var(--muted);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin-top:.7rem;color:var(--ink-soft);font-size:.95rem}
+
+/* final cta + footer */
+.final{text-align:center;padding:96px 0}
+.final .box{padding:4rem 1.5rem;position:relative;overflow:hidden}
+.final h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:1rem auto 1.2rem;max-width:18ch}
+.final p{color:var(--ink-soft);max-width:32rem;margin:0 auto 2rem}
+footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;color:var(--muted)}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+@media(max-width:700px){.foot{grid-template-columns:1fr 1fr}}
+.foot h4{font-family:"Geist Mono",monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.8rem;font-weight:500}
+.foot a{display:block;margin-bottom:.45rem}
+.foot a:hover{color:var(--ink)}
+.copy{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.8rem}
+</style>
+</head>
+<body>
+
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><img class="logo-mark" src="logo-96.png" alt="">Freedom Mentor</a>
+    <div class="nav-links">
+      <a href="#method">Method</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Programs</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="cta cta-dark" data-book href="#">Book a free call</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="hero-emblem" src="logo-320.png" alt="Freedom Mentor helmet and wings">
+    <span class="chip">12-week 1:1 coaching for men</span>
+    <h1 class="display">Stop managing the room. <span class="ital grad">Start living</span> in it.</h1>
+    <p class="sub">If you've gotten quieter over the years, not because you have less to say but because it's easier not to, this is for you. We work on the pattern underneath, not the script on the surface.</p>
+    <div class="hero-ctas">
+      <a class="cta arrow" data-book href="#">Book a free intro call</a>
+      <a class="cta cta-ghost" href="#pricing">See programs</a>
+    </div>
+    <p class="hero-note">Start with a free conversation to see if it fits. No commitment.</p>
+    <div class="pillars">
+      <span class="chip">01 · Reveal</span>
+      <span class="chip">02 · Reclaim</span>
+      <span class="chip">03 · Reinforce</span>
+      <span class="chip">Works alongside therapy</span>
+    </div>
+  </div>
+</header>
+
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">The method</span>
+      <h2 class="display">Advice fails when the problem is <span class="ital">underneath</span> it.</h2>
+      <p>"Be more direct" makes sense until you're in the conversation. The script disappears the moment you don't believe you're allowed to use it. So we start below the script.</p>
+    </div>
+    <div class="center">
+      <div class="seg" role="group" aria-label="Method phase" id="methodSeg">
+        <button type="button" aria-pressed="true" data-i="0">Reveal</button>
+        <button type="button" aria-pressed="false" data-i="1">Reclaim</button>
+        <button type="button" aria-pressed="false" data-i="2">Reinforce</button>
+      </div>
+    </div>
+    <div class="method-grid">
+      <div class="surface method-main">
+        <span class="num" id="mNum">PHASE 01 · WEEKS 1–4</span>
+        <h3 class="display" id="mTitle">Reveal</h3>
+        <p id="mBody"></p>
+      </div>
+      <div class="surface method-side" id="mSide"></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:24px">
+  <div class="wrap split">
+    <div>
+      <span class="kicker">Between sessions</span>
+      <h2 class="display">Not just a call a week. A <span class="ital grad">plan</span> you can follow.</h2>
+      <p>Most coaching ends when the call does. Here you get a written week-by-week plan, one exercise to run in your real life each week, and check-ins in between, so the change happens where it counts: at home, at work, in the hard conversation.</p>
+      <ul class="checks">
+        <li>A written 12-week plan built around your pattern</li>
+        <li>One real-life exercise a week, reviewed together</li>
+        <li>Check-ins between sessions when things come up</li>
+        <li>Works alongside therapy, not instead of it</li>
+      </ul>
+      <a class="cta arrow" href="#pricing">Compare programs</a>
+    </div>
+    <div class="surface plan" aria-label="Example weekly plan">
+      <div class="plan-head">
+        <span class="kicker" style="letter-spacing:.14em">Your plan · example</span>
+        <span class="status s-now">Week 5 of 12</span>
+      </div>
+      <div class="plan-row"><span class="wk">WK 01</span><div><b>Map the pattern</b><span class="d">Where you go quiet, and what it protects</span></div><span class="status s-done">Done</span></div>
+      <div class="plan-row"><span class="wk">WK 03</span><div><b>Find the original rule</b><span class="d">"Having needs makes you difficult"</span></div><span class="status s-done">Done</span></div>
+      <div class="plan-row"><span class="wk">WK 05</span><div><b>Say the small thing</b><span class="d">One honest preference a day, out loud</span></div><span class="status s-now">This week</span></div>
+      <div class="plan-row"><span class="wk">WK 08</span><div><b>The conversation you've avoided</b><span class="d">Prepared, practiced, then had</span></div><span class="status s-next">Up next</span></div>
+      <div class="plan-row"><span class="wk">WK 12</span><div><b>Your operating rules</b><span class="d">Something to live by, not just nod at</span></div><span class="status s-next">Up next</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:1.6rem">
+      <span class="kicker">Programs</span>
+      <h2 class="display">Start small. <span class="ital">Go as deep</span> as you need.</h2>
+      <p>Every step up builds on the last one. Begin with a free workbook or a single session, then choose group or 1:1.</p>
+    </div>
+    <div class="price-top">
+      <div class="seg" role="group" aria-label="Payment option" id="paySeg">
+        <button type="button" aria-pressed="true" data-pay="full">Pay in full</button>
+        <button type="button" aria-pressed="false" data-pay="plan">Payment plan</button>
+      </div>
+    </div>
+
+    <div id="freeRow"></div>
+    <div class="tiers" id="tiers"></div>
+    <div class="extras" id="extras"></div>
+    <p class="fine">Every program starts with a free intro call. Clarity Session fee is credited toward any program bought within 7 days. Coaching is not therapy or medical care.</p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="mq"></div>
+</div>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 class="display">Questions, <span class="ital">answered</span></h2>
+    </div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<section class="final" style="padding-top:24px">
+  <div class="wrap">
+    <div class="surface box">
+      <span class="kicker">One question to start</span>
+      <h2 class="display">What's the pattern underneath what you <span class="ital grad">keep running into?</span></h2>
+      <p>Spend 75 minutes finding out. If you keep going, the session pays for itself.</p>
+      <a class="cta arrow" data-book href="#">Book a free intro call</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#" class="logo" style="margin-bottom:.8rem"><img class="logo-mark" src="logo-96.png" alt="">Freedom Mentor</a>
+        <p style="max-width:22rem">Reveal • Reclaim • Reinforce. Coaching for men who are done keeping the peace at their own expense.</p>
+      </div>
+      <div><h4>Programs</h4><a href="#pricing">Clarity Session</a><a href="#pricing">6-week group</a><a href="#pricing">12-week 1:1</a><a href="#pricing">In person</a></div>
+      <div><h4>More</h4><a href="#method">Method</a><a href="#faq">FAQ</a><a data-book href="#">Book</a></div>
+    </div>
+    <div class="copy"><span>Freedom Mentor © 2026</span><span>Coaching, not therapy or medical care</span></div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   EDIT PRICES HERE: the only place they live.
+   Change a price here and every card updates.
+   ============================================================ */
+const BOOK_URL = "https://calendly.com/marco-remember2forget/get-clarity-free-conversation"; // free intro call; every CTA opens this
+const WORKBOOK_URL = ""; // set a link to show the free workbook row
+
+const PRICING = {
+  free: { name: "Break the Blame Cycle", price: "$0", desc: "Free workbook: spot the pattern on your own, in an evening.", cta: "Get the workbook" },
+  tiers: [
+    { id: "clarity", name: "Clarity Session", desc: "One focused 1:1 session",
+      full: { amt: "$129", per: "once" }, plan: { amt: "$129", per: "once" },
+      meta: "75 minutes · 1:1 · video call",
+      cta: "Book via free intro call",
+      features: ["Find the pattern underneath what keeps happening", "Leave with one clear next step", ["Fee credited toward any program", "If you join within 7 days"]] },
+    { id: "group", name: "6-Week Group", desc: "Do the work alongside other men",
+      full: { amt: "$997", per: "total" }, plan: { amt: "2 × $529", per: "monthly" },
+      meta: "8–10 men · weekly live call",
+      cta: "Apply via free intro call",
+      features: ["Weekly live group call", "One real-life exercise a week", "Check-ins between calls", "Reveal • Reclaim • Reinforce, group pace"] },
+    { id: "one", name: "12-Week 1:1", desc: "The full program, built around you", featured: "Recommended",
+      full: { amt: "$4,000", per: "total" }, plan: { amt: "3 × $1,400", per: "monthly" },
+      meta: "12 weekly 1:1 sessions",
+      cta: "Apply via free intro call",
+      features: ["Written week-by-week plan", "Weekly 1:1 session", "One exercise a week, reviewed together", "Check-ins between sessions", ["Works alongside therapy", "Not a replacement for it"]] }
+  ],
+  vip: { name: "In Person / VIP", desc: "12 weeks, including in-person days where you are.",
+         amt: "From $10,000", per: "by application", cta: "Apply via free intro call",
+         features: ["Everything in 12-Week 1:1", "In-person intensive days", "Quoted by location (travel and venue included)"] },
+  continuation: { name: "Continuation", desc: "Keep momentum after any program.",
+         amt: "$300", per: "/mo", cta: "Ask about continuing",
+         features: ["2 calls a month", "Check-ins between calls", "Cancel anytime"] }
+};
+
+const METHOD = [
+  { num: "PHASE 01 · WEEKS 1–4", title: "Reveal",
+    body: "Getting underneath the story you've been running: finding the actual fear, not the version you've gotten used to telling yourself.",
+    side: ["Where you go quiet, and why it felt like the reasonable call", "The belief about honesty you picked up along the way", "What the filter before you speak is protecting"] },
+  { num: "PHASE 02 · WEEKS 5–8", title: "Reclaim",
+    body: "Recovering what you stopped letting yourself have: the directness, the ability to push back without it feeling catastrophic, the wants you learned to stop mentioning.",
+    side: ["Say what you mean without rehearsing it ten times", "Push back without bracing for the fallout", "Name what you want, out loud"] },
+  { num: "PHASE 03 · WEEKS 9–12", title: "Reinforce",
+    body: "Where it gets real. Actual conversations, actual practice, and something you can live by, not just nod at.",
+    side: ["The conversation you've been avoiding, prepared and then had", "Practice in your real life, reviewed weekly", "Your own operating rules, so it lasts after week 12"] }
+];
+
+const FAQ = [
+  ["Is this therapy?", "No. This is coaching. It works alongside therapy, and many clients do both. If you're in crisis, please contact a licensed professional or local emergency services."],
+  ["Who is this for?", "Men who've learned to keep the peace at their own expense: quieter at home, braced in hard conversations, tired in a way they can't quite explain."],
+  ["Group or 1:1: which should I pick?", "Group is the lighter step: same method, other men doing the same work, a lower price. 1:1 is built around your pattern, with a written plan and check-ins. Not sure? Start with a Clarity Session and decide after."],
+  ["What happens in the Clarity Session?", "75 minutes, 1:1. We look at what keeps happening and find the pattern underneath it. You leave with one clear next step. If you join a program within 7 days, the fee counts toward it."],
+  ["Can I pay over time?", "Yes. The group can be paid in 2 monthly payments and the 12-week 1:1 in 3. Use the 'Payment plan' toggle above to see the amounts."],
+  ["What's the in-person option?", "The full 12 weeks plus in-person intensive days. It's quoted by location because travel and venue vary, and it's by application."]
+];
+
+const MARQUEE = ["Say what you mean", "Stop bracing", "Push back calmly", "Name what you want", "Have the conversation", "Stop keeping score", "Be settled at home"];
+
+/* ---------- rendering ---------- */
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const li = f => Array.isArray(f) ? `<li><span>${esc(f[0])}<small>${esc(f[1])}</small></span></li>` : `<li><span>${esc(f)}</span></li>`;
+let pay = "full";
+
+function renderPricing() {
+  const P = PRICING;
+  document.getElementById("freeRow").innerHTML = !WORKBOOK_URL ? "" : `
+    <div class="surface free-row">
+      <div class="l"><span class="tag">${esc(P.free.price)}</span>
+        <div><b>${esc(P.free.name)}</b><p>${esc(P.free.desc)}</p></div></div>
+      <a class="cta cta-ghost arrow" href="${WORKBOOK_URL}">${esc(P.free.cta)}</a>
+    </div>`;
+  document.getElementById("tiers").innerHTML = P.tiers.map(t => {
+    const p = t[pay];
+    return `<div class="surface tier${t.featured ? " featured" : ""}">
+      ${t.featured ? `<span class="badge">◆ ${esc(t.featured)}</span>` : ""}
+      <h3 class="display">${esc(t.name)}</h3>
+      <p class="desc">${esc(t.desc)}</p>
+      <p class="price"><span class="display amt">${esc(p.amt)}</span><span class="per">${esc(p.per)}</span></p>
+      <div class="meta">${esc(t.meta)}</div>
+      <a class="cta w-full arrow" data-book href="#">${esc(t.cta)}</a>
+      <ul>${t.features.map(li).join("")}</ul>
+    </div>`;
+  }).join("");
+  const v = P.vip, c = P.continuation;
+  document.getElementById("extras").innerHTML = `
+    <div class="surface tier vip">
+      <h3 class="display">${esc(v.name)}</h3><p class="desc">${esc(v.desc)}</p>
+      <p class="price"><span class="display amt">${esc(v.amt)}</span><span class="per">${esc(v.per)}</span></p>
+      <ul>${v.features.map(li).join("")}</ul>
+      <a class="cta arrow" data-book href="#" style="align-self:flex-start;margin-top:1.4rem">${esc(v.cta)}</a>
+    </div>
+    <div class="surface tier cont">
+      <h3 class="display">${esc(c.name)}</h3><p class="desc">${esc(c.desc)}</p>
+      <p class="price"><span class="display amt">${esc(c.amt)}</span><span class="per">${esc(c.per)}</span></p>
+      <ul>${c.features.map(li).join("")}</ul>
+      <a class="cta cta-ghost arrow" data-book href="#" style="align-self:flex-start;margin-top:1.4rem">${esc(c.cta)}</a>
+    </div>`;
+  wireBook();
+}
+
+function renderMethod(i) {
+  const m = METHOD[i];
+  document.getElementById("mNum").textContent = m.num;
+  document.getElementById("mTitle").textContent = m.title;
+  document.getElementById("mBody").textContent = m.body;
+  document.getElementById("mSide").innerHTML = m.side.map(s => `<div class="row"><span class="dot"></span><span>${esc(s)}</span></div>`).join("");
+}
+
+function seg(id, onPick) {
+  const el = document.getElementById(id);
+  el.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    onPick(b);
+  });
+}
+
+function wireBook() {
+  document.querySelectorAll("[data-book]").forEach(a => { a.href = BOOK_URL; a.target = "_blank"; a.rel = "noopener"; });
+}
+
+seg("methodSeg", b => renderMethod(+b.dataset.i));
+seg("paySeg", b => { pay = b.dataset.pay; renderPricing(); });
+renderMethod(0);
+renderPricing();
+document.getElementById("faqList").innerHTML = FAQ.map(([q, a]) => `<details class="surface"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+const mq = MARQUEE.map(w => `<span>${esc(w)}</span><i>◆</i>`).join("");
+document.getElementById("mq").innerHTML = mq + mq;
+</script>
+</body>
+</html>
