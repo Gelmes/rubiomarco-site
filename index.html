@@ -110,6 +110,15 @@ section{padding:88px 0}
 .s-now{background:color-mix(in srgb,var(--accent2) 18%,transparent);color:#8a5614}
 .s-next{background:rgba(21,19,13,.06);color:var(--muted)}
 
+/* about */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+@media(max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
+.about-photo{padding:10px;box-shadow:var(--shadow-card);max-width:440px;margin:0 auto;width:100%}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:.8rem}
+.about h2{font-size:clamp(2rem,4.2vw,3.1rem);margin:.9rem 0 1.2rem}
+.about p{color:var(--ink-soft);margin-bottom:1rem}
+.creds{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+
 /* pricing */
 #pricing{background:linear-gradient(var(--bg),var(--bg2) 30%,var(--bg))}
 .price-top{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-bottom:2.6rem}
@@ -185,6 +194,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
     <div class="nav-links">
       <a href="#method">Method</a>
       <a href="#how">How it works</a>
+      <a href="#about">About</a>
       <a href="#pricing">Programs</a>
       <a href="#faq">FAQ</a>
     </div>
@@ -261,6 +271,30 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
       <div class="plan-row"><span class="wk">WK 05</span><div><b>Say the small thing</b><span class="d">One honest preference a day, out loud</span></div><span class="status s-now">This week</span></div>
       <div class="plan-row"><span class="wk">WK 08</span><div><b>The conversation you've avoided</b><span class="d">Prepared, practiced, then had</span></div><span class="status s-next">Up next</span></div>
       <div class="plan-row"><span class="wk">WK 12</span><div><b>Your operating rules</b><span class="d">Something to live by, not just nod at</span></div><span class="status s-next">Up next</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:24px">
+  <div class="wrap about">
+    <div class="surface about-photo">
+      <picture>
+        <source type="image/webp" srcset="marco-720.webp 720w, marco-1080.webp 1080w" sizes="(max-width:860px) 90vw, 440px">
+        <img src="marco-720.jpg" width="720" height="900" loading="lazy" decoding="async" alt="Marco, founder of Freedom Mentor">
+      </picture>
+    </div>
+    <div>
+      <span class="kicker">About Marco · Engineer turned coach</span>
+      <h2 class="display">I spent 10 years debugging machines. Then I debugged <span class="ital grad">the pattern running me.</span></h2>
+      <p>For over a decade I've been an engineer: firmware, robots, the systems nobody notices until they break. I was also the guy who kept the peace. I said yes when I meant no, over-explained, and fixed everyone else's problems so I didn't have to look at mine.</p>
+      <p>Engineering taught me something the self-help shelf never did. When a system keeps failing the same way, you don't patch the symptom. You find the loop underneath it. So I turned that on myself, and Reveal • Reclaim • Reinforce is the method that came out of it.</p>
+      <p>I'm not a psychologist and I won't pretend to be. I'm a man who's been inside this pattern and found a way out. Now I coach men through the same thing: directly, without the guru act, and with real practice between sessions. Coaching works alongside therapy, not instead of it.</p>
+      <div class="creds">
+        <span class="chip">BS Computer Engineering · UC Riverside</span>
+        <span class="chip">10+ years in engineering</span>
+        <span class="chip">3 years teaching robotics</span>
+        <span class="chip">English &amp; Español</span>
+      </div>
     </div>
   </div>
 </section>
