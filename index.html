@@ -198,7 +198,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
       <a href="#pricing">Programs</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="cta cta-dark" data-book href="#">Book a free call</a>
+    <a class="cta cta-dark" data-book href="#">Apply for a spot</a>
   </div>
 </nav>
 
@@ -209,10 +209,10 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
     <h1 class="display">Stop managing the room. <span class="ital grad">Start living</span> in it.</h1>
     <p class="sub">If you've gotten quieter over the years, not because you have less to say but because it's easier not to, this is for you. We work on the pattern underneath, not the script on the surface.</p>
     <div class="hero-ctas">
-      <a class="cta arrow" data-book href="#">Book a free intro call</a>
+      <a class="cta arrow" data-book href="#">Apply for a spot</a>
       <a class="cta cta-ghost" href="#pricing">See programs</a>
     </div>
-    <p class="hero-note">Start with a free conversation to see if it fits. No commitment.</p>
+    <p class="hero-note">It starts with a free call to see if it's a fit. No commitment.</p>
     <div class="pillars">
       <span class="chip">01 · Reveal</span>
       <span class="chip">02 · Reclaim</span>
@@ -316,7 +316,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
     <div id="freeRow"></div>
     <div class="tiers" id="tiers"></div>
     <div class="extras" id="extras"></div>
-    <p class="fine">Every program starts with a free intro call. Clarity Session fee is credited toward any program bought within 7 days. Coaching is not therapy or medical care.</p>
+    <p class="fine">Every application starts with a free call to see if it's a fit. Clarity Session fee is credited toward any program bought within 7 days. Coaching is not therapy or medical care.</p>
   </div>
 </section>
 
@@ -340,7 +340,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
       <span class="kicker">One question to start</span>
       <h2 class="display">What's the pattern underneath what you <span class="ital grad">keep running into?</span></h2>
       <p>Spend 75 minutes finding out. If you keep going, the session pays for itself.</p>
-      <a class="cta arrow" data-book href="#">Book a free intro call</a>
+      <a class="cta arrow" data-book href="#">Apply for a spot</a>
     </div>
   </div>
 </section>
@@ -353,7 +353,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
         <p style="max-width:22rem">Reveal • Reclaim • Reinforce. Coaching for men who are done keeping the peace at their own expense.</p>
       </div>
       <div><h4>Programs</h4><a href="#pricing">Clarity Session</a><a href="#pricing">6-week group</a><a href="#pricing">12-week 1:1</a><a href="#pricing">In person</a></div>
-      <div><h4>More</h4><a href="#method">Method</a><a href="#faq">FAQ</a><a data-book href="#">Book</a></div>
+      <div><h4>More</h4><a href="#method">Method</a><a href="#faq">FAQ</a><a data-book href="#">Apply</a></div>
     </div>
     <div class="copy"><span>Freedom Mentor © 2026</span><span>Coaching, not therapy or medical care</span></div>
   </div>
@@ -364,7 +364,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
    EDIT PRICES HERE: the only place they live.
    Change a price here and every card updates.
    ============================================================ */
-const BOOK_URL = "https://calendly.com/marco-remember2forget/get-clarity-free-conversation"; // free intro call; every CTA opens this
+const BOOK_URL = "https://calendly.com/marco-remember2forget/get-clarity-free-conversation"; // free fit call; every CTA opens this
 const WORKBOOK_URL = ""; // set a link to show the free workbook row
 
 const PRICING = {
@@ -373,21 +373,21 @@ const PRICING = {
     { id: "clarity", name: "Clarity Session", desc: "One focused 1:1 session",
       full: { amt: "$129", per: "once" }, plan: { amt: "$129", per: "once" },
       meta: "75 minutes · 1:1 · video call",
-      cta: "Book via free intro call",
+      cta: "Claim your session",
       features: ["Find the pattern underneath what keeps happening", "Leave with one clear next step", ["Fee credited toward any program", "If you join within 7 days"]] },
     { id: "group", name: "6-Week Group", desc: "Do the work alongside other men",
       full: { amt: "$997", per: "total" }, plan: { amt: "2 × $529", per: "monthly" },
       meta: "8–10 men · weekly live call",
-      cta: "Apply via free intro call",
+      cta: "Apply for a spot",
       features: ["Weekly live group call", "One real-life exercise a week", "Check-ins between calls", "Reveal • Reclaim • Reinforce, group pace"] },
     { id: "one", name: "12-Week 1:1", desc: "The full program, built around you", featured: "Recommended",
       full: { amt: "$4,000", per: "total" }, plan: { amt: "3 × $1,400", per: "monthly" },
       meta: "12 weekly 1:1 sessions",
-      cta: "Apply via free intro call",
+      cta: "Apply for a spot",
       features: ["Written week-by-week plan", "Weekly 1:1 session", "One exercise a week, reviewed together", "Check-ins between sessions", ["Works alongside therapy", "Not a replacement for it"]] }
   ],
   vip: { name: "In Person / VIP", desc: "12 weeks, including in-person days where you are.",
-         amt: "From $10,000", per: "by application", cta: "Apply via free intro call",
+         amt: "From $10,000", per: "by application", cta: "Apply for VIP",
          features: ["Everything in 12-Week 1:1", "In-person intensive days", "Quoted by location (travel and venue included)"] },
   continuation: { name: "Continuation", desc: "Keep momentum after any program.",
          amt: "$300", per: "/mo", cta: "Ask about continuing",
