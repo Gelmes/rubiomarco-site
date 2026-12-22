@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Break the Blame Cycle: a one-evening workbook — Freedom Mentor</title>
+<meta name="description" content="A free one-evening workbook for men who keep the peace at their own expense. Spot the pattern, count what it costs, and pick one honest step for this week.">
+<link rel="icon" type="image/png" href="../logo-96.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Serif:ital@1&family=Geist+Mono:wght@400..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3efe6;--bg2:#fbf9f3;--ink:#15130d;--ink-soft:#4b463a;--muted:#6f6a5a;--line:rgba(21,19,13,.12);--accent:#1F7A5C;--amber:#C9822B;--shadow:0 1px 2px rgba(21,19,13,.06),0 18px 40px -24px rgba(21,19,13,.4)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+nav{border-bottom:1px solid var(--line)}
+nav .in{max-width:760px;margin:0 auto;padding:0 22px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo img{height:26px;width:auto}
+.tools{display:flex;gap:.5rem}
+.btn{font:500 .85rem Inter,sans-serif;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:999px;padding:.45rem .95rem;cursor:pointer;text-decoration:none}
+.btn.solid{background:var(--ink);color:var(--bg2);border-color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:56px 22px 72px}
+.kicker{font-family:"Geist Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.025em;line-height:.98;font-size:clamp(2.2rem,6vw,3.2rem);margin:.8rem 0 .8rem}
+h1 em{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;letter-spacing:0}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;font-size:1.55rem;margin:.35rem 0 .6rem}
+.lead{color:var(--ink-soft);font-size:1.05rem;margin-bottom:1.6rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.4rem}
+.chip{font-family:"Geist Mono",monospace;font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;color:var(--ink-soft);background:var(--bg2)}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:1.1rem;box-shadow:var(--shadow);padding:1.8rem 1.6rem;margin-bottom:1.4rem}
+.card p{color:var(--ink-soft);margin-bottom:.8rem}
+.card p:last-child{margin-bottom:0}
+.step{font-family:"Geist Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.q{margin-top:1.1rem}
+.q label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.35rem}
+.q small{display:block;color:var(--muted);font-size:.82rem;margin:-.2rem 0 .4rem}
+textarea{width:100%;min-height:4.6rem;resize:vertical;font:400 .95rem/1.55 Inter,sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:.7rem;padding:.65rem .8rem}
+textarea:focus{outline:2px solid rgba(31,122,92,.35);border-color:var(--accent)}
+.loop{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin:1rem 0 .4rem}
+.loop div{background:var(--bg);border:1px solid var(--line);border-radius:.8rem;padding:.7rem .6rem;font-size:.82rem;color:var(--ink-soft)}
+.loop b{display:block;font-family:"Geist Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:.2rem}
+.grid3{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.88rem}
+th,td{border:1px solid var(--line);padding:.45rem .4rem;text-align:center}
+th{font-family:"Geist Mono",monospace;font-size:.7rem;font-weight:500;color:var(--muted)}
+td:first-child,th:first-child{text-align:left}
+td input{width:1.1rem;height:1.1rem;accent-color:var(--accent)}
+.safety{font-size:.85rem;color:var(--muted);border-left:3px solid var(--amber);padding-left:.9rem;margin:1.6rem 0 2.2rem}
+.end{background:var(--ink);color:var(--bg2);border-radius:1.1rem;padding:2rem 1.6rem;margin-top:2rem}
+.end h2{color:var(--bg2)}
+.end p{color:rgba(251,249,243,.78);margin-bottom:1.1rem}
+.end .btn{background:var(--bg2);color:var(--ink);border:0;display:inline-block}
+.saved{font-size:.78rem;color:var(--muted);margin-top:.6rem}
+@media(max-width:640px){.loop{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}}
+@media print{nav,.saved,.end .btn{display:none}body{background:#fff}.card{box-shadow:none;break-inside:avoid}textarea{border:0;border-bottom:1px solid #999;border-radius:0;min-height:5.5rem;resize:none}.end{background:#fff;color:#000;border:1px solid #999}.end h2,.end p{color:#000}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="logo" href="/"><img src="../logo-96.png" alt="">Freedom Mentor</a>
+  <div class="tools"><button class="btn" onclick="window.print()">Print / save PDF</button></div>
+</div></nav>
+
+<main>
+  <span class="kicker">Free workbook · Reveal • Reclaim • Reinforce</span>
+  <h1>Break the <em>blame cycle.</em></h1>
+  <p class="lead">One evening and a pen. By the end you'll be able to see the pattern that keeps playing out, count what it costs you, and choose one honest step for this week.</p>
+  <div class="meta"><span class="chip">About 60–90 minutes</span><span class="chip">5 parts</span><span class="chip">Your answers stay on this device</span></div>
+
+  <div class="card">
+    <span class="step">Before you start</span>
+    <h2>How the cycle works</h2>
+    <p>Most men who keep the peace aren't weak or passive. They learned, somewhere along the way, that saying the true thing costs more than swallowing it. So they swallow it. It works for a while. Then the swallowed stuff comes back out as resentment, usually aimed at someone, and then as guilt, which is usually aimed inward. Then they smooth things over, and the loop starts again.</p>
+    <div class="loop">
+      <div><b>1 · Trigger</b>Something matters to you</div>
+      <div><b>2 · Filter</b>"Not worth it." You go quiet</div>
+      <div><b>3 · Cost</b>It builds up, unsaid</div>
+      <div><b>4 · Blame</b>Them, then yourself</div>
+      <div><b>5 · Smooth</b>Keep the peace. Repeat</div>
+    </div>
+    <p>You can't fix a loop you can't see, so tonight is about seeing it. Be honest rather than impressive. Nobody reads this but you.</p>
+  </div>
+
+  <div class="card">
+    <span class="step">Part 1 · Reveal</span>
+    <h2>The last three times you went quiet</h2>
+    <p>Think of three recent moments when you had something to say and didn't say it. They can be small: where to eat, a coworker taking credit, a plan you went along with.</p>
+    <div class="q"><label>Moment 1: what happened, what you wanted to say, what you did instead</label><textarea data-k="m1"></textarea></div>
+    <div class="q"><label>Moment 2</label><textarea data-k="m2"></textarea></div>
+    <div class="q"><label>Moment 3</label><textarea data-k="m3"></textarea></div>
+    <div class="q"><label>What do the three have in common?</label><small>Who were you with? What were you afraid would happen? What did you tell yourself in the moment?</small><textarea data-k="common"></textarea></div>
+  </div>
+
+  <div class="card">
+    <span class="step">Part 2 · Reveal</span>
+    <h2>Find the filter</h2>
+    <p>Right before you go quiet, a sentence runs in your head. It's fast, and it sounds reasonable. "It's not a big deal." "They'll get upset." "I'll just handle it myself." Find yours.</p>
+    <div class="q"><label>The sentence that runs right before I go quiet</label><textarea data-k="filter"></textarea></div>
+    <div class="q"><label>Finish this: "If I say what I really think, then…"</label><textarea data-k="rule"></textarea></div>
+    <div class="q"><label>Where did you learn that rule? When was it true?</label><small>It probably made sense once. That's worth noticing, not judging.</small><textarea data-k="origin"></textarea></div>
+  </div>
+
+  <div class="card">
+    <span class="step">Part 3 · Reveal</span>
+    <h2>Count the cost</h2>
+    <p>Keeping the peace feels free in the moment. It isn't. Write down what it's actually costing you.</p>
+    <div class="grid3">
+      <div class="q"><label>Energy</label><small>What leaves you tired?</small><textarea data-k="c_energy"></textarea></div>
+      <div class="q"><label>Closeness</label><small>Who knows the real you less because of it?</small><textarea data-k="c_close"></textarea></div>
+      <div class="q"><label>Respect</label><small>Your own, or other people's</small><textarea data-k="c_respect"></textarea></div>
+      <div class="q"><label>Time and plans</label><small>What have you postponed or given up?</small><textarea data-k="c_time"></textarea></div>
+    </div>
+    <div class="q"><label>Where does the blame land afterwards: on them, on you, or both?</label><textarea data-k="blame"></textarea></div>
+  </div>
+
+  <div class="card">
+    <span class="step">Part 4 · Reclaim</span>
+    <h2>Test the rule</h2>
+    <p>Treat the rule from Part 2 like a claim an engineer has to check. What's the evidence?</p>
+    <div class="q"><label>Times it held true: speaking up really did go badly</label><textarea data-k="ev_for"></textarea></div>
+    <div class="q"><label>Times it didn't: you said the true thing and it was fine, or better</label><textarea data-k="ev_against"></textarea></div>
+    <div class="q"><label>A more accurate version of the rule</label><small>For example: "Saying what I think can be uncomfortable, and I can handle uncomfortable."</small><textarea data-k="new_rule"></textarea></div>
+  </div>
+
+  <div class="card">
+    <span class="step">Part 5 · Reinforce</span>
+    <h2>One honest step this week</h2>
+    <p>Not a confrontation. One small true sentence in a low-stakes moment. Small reps build the muscle.</p>
+    <div class="q"><label>Who, and in what situation?</label><textarea data-k="who"></textarea></div>
+    <div class="q"><label>The exact sentence you'll say</label><small>Short and plain. "I'd rather do X." "That doesn't work for me." "I see it differently."</small><textarea data-k="line"></textarea></div>
+    <table>
+      <tr><th>Each day: did I say one true thing I'd normally swallow?</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>S</th></tr>
+      <tr><td>Said it</td><td><input type="checkbox" data-k="d1"></td><td><input type="checkbox" data-k="d2"></td><td><input type="checkbox" data-k="d3"></td><td><input type="checkbox" data-k="d4"></td><td><input type="checkbox" data-k="d5"></td><td><input type="checkbox" data-k="d6"></td><td><input type="checkbox" data-k="d7"></td></tr>
+    </table>
+    <div class="q"><label>At the end of the week: what happened, and how did it feel?</label><textarea data-k="review"></textarea></div>
+  </div>
+
+  <p class="safety">This workbook is coaching material, not therapy or medical care. If you're in danger or thinking about hurting yourself, call 911 or call/text 988 (Suicide &amp; Crisis Lifeline).</p>
+
+  <div class="end">
+    <span class="kicker" style="color:rgba(251,249,243,.6)">What's next</span>
+    <h2>Seeing the pattern is step one.</h2>
+    <p>Changing it is easier with someone in your corner. If tonight showed you something you'd like to work on, start with a free intro session and we'll see whether coaching fits.</p>
+    <a class="btn" href="/#pricing">See how coaching works</a>
+  </div>
+  <p class="saved" id="saved">Your answers save automatically in this browser only. Nothing is sent anywhere.</p>
+</main>
+
+<script>
+const KEY = "fm-workbook-v1";
+const data = JSON.parse(localStorage.getItem(KEY) || "{}");
+document.querySelectorAll("[data-k]").forEach(el => {
+  const k = el.dataset.k;
+  if (el.type === "checkbox") el.checked = !!data[k]; else if (data[k]) el.value = data[k];
+  el.addEventListener(el.type === "checkbox" ? "change" : "input", () => {
+    data[k] = el.type === "checkbox" ? el.checked : el.value;
+    localStorage.setItem(KEY, JSON.stringify(data));
+  });
+});
+</script>
+</body>
+</html>
