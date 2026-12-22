@@ -365,6 +365,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 36px;font-size:.875rem;co
    Change a price here and every card updates.
    ============================================================ */
 const BOOK_URL = "https://vitalgather.com/r/cmsjhx75v000cqk2g3e7msytn"; // free intro session registration (Vitalgather); every CTA opens this
+const CLARITY_URL = "https://vitalgather.com/r/cmxz4auvs0001pf2fn4auxalp"; // paid $129 Clarity Session (Vitalgather, includes agreement)
 const WORKBOOK_URL = "workbook/"; // set a link to show the free workbook row
 
 const PRICING = {
@@ -373,7 +374,7 @@ const PRICING = {
     { id: "clarity", name: "Clarity Session", desc: "One focused 1:1 session",
       full: { amt: "$129", per: "once" }, plan: { amt: "$129", per: "once" },
       meta: "75 minutes · 1:1 · video call",
-      cta: "Claim your session",
+      cta: "Request your session", url: CLARITY_URL,
       features: ["Find the pattern underneath what keeps happening", "Leave with one clear next step", ["Fee credited toward any program", "If you join within 7 days"]] },
     { id: "group", name: "6-Week Group", desc: "Do the work alongside other men",
       full: { amt: "$997", per: "total" }, plan: { amt: "2 × $529", per: "monthly" },
@@ -438,7 +439,7 @@ function renderPricing() {
       <p class="desc">${esc(t.desc)}</p>
       <p class="price"><span class="display amt">${esc(p.amt)}</span><span class="per">${esc(p.per)}</span></p>
       <div class="meta">${esc(t.meta)}</div>
-      <a class="cta w-full arrow" data-book href="#">${esc(t.cta)}</a>
+      ${t.url ? `<a class="cta w-full arrow" href="${t.url}" target="_blank" rel="noopener">${esc(t.cta)}</a>` : `<a class="cta w-full arrow" data-book href="#">${esc(t.cta)}</a>`}
       <ul>${t.features.map(li).join("")}</ul>
     </div>`;
   }).join("");
